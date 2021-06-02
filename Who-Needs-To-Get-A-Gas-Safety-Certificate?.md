@@ -1,6 +1,6 @@
 **In the event that you are a property manager**
 
-Landowners are the solitary individuals legally necessary to have a**[ gas safety certificate in central London](https://touchofheat.co.uk/gas-safety-certificate)**, to ensure their properties are ok for occupants. There's a particular testament for this reason. It&#39;s called, as you may expect, a Landowner Gas Security Record!
+Landowners are the solitary individuals legally necessary to have a**[[gas safety certificate in central London](https://touchofheat.co.uk/services/gas-safety-certificate-london/)]**, to ensure their properties are ok for occupants. There's a particular testament for this reason. It&#39;s called, as you may expect, a Landowner Gas Security Record!
 
 **In case you're a mortgage holder**
 
